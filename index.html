@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AUTOPARK MALL</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🟣 Intro -->
+<div id="intro">
+  <h1>AUTOPARK MALL</h1>
+  <p>ระบบจองที่จอดรถอัจฉริยะ</p>
+  <button onclick="start()">เข้าสู่ระบบ</button>
+</div>
+
+<!-- ⚠️ ป้ายเตือน -->
+<div class="notice">
+  ⚠️ จอดได้ไม่เกิน 3 ชั่วโมง / ปรับ 20 บาทต่อนาทีหากเกินกำหนด
+</div>
+
+<!-- 🅿️ ระบบหลัก -->
+<div id="main" style="display:none">
+
+  <h2>AUTOPARK</h2>
+
+  <!-- 🗺 แผนผัง -->
+  <h3>เลือกช่องจอด (20 ช่อง)</h3>
+  <div id="grid"></div>
+
+  <!-- 🔴 ช่องที่เลือก -->
+  <h3 id="selectedBox">🔴 ยังไม่ได้เลือกช่อง</h3>
+
+  <!-- 🧾 ฟอร์ม -->
+  <div class="form-box">
+
+    <input id="name" placeholder="ชื่อ - นามสกุล">
+
+    <div class="row">
+      <input id="date" type="date">
+      <input id="time" type="time">
+    </div>
+
+    <button onclick="book()">ยืนยันจอง</button>
+  </div>
+
+  <!-- ⏱ countdown -->
+  <div id="timer"></div>
+
+  <!-- ❌ ยกเลิก -->
+  <button class="cancel-btn" onclick="cancel()">ยกเลิกการจอง</button>
+
+  <!-- 📋 list -->
+  <h3>สถานะทั้งหมด</h3>
+  <div id="list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
